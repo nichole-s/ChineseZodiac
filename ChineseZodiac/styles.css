@@ -1,0 +1,152 @@
+/* Basic CSS for layout */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    width: 80%;
+    max-width: 1200px;
+    padding: 10px;
+}
+
+header, nav, .content, .button-nav, footer {
+    margin: 10px 0;
+    padding: 10px;
+}
+
+nav { background-color: #e6e6fa; }
+
+.content { background-color: #fafad2; }
+
+.button-nav { 
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #ffebcd;
+    width: 100%; 
+}
+
+.button-nav a {
+    display: inline-block;
+}
+
+.button-nav img {
+    max-height: 50px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.button-nav img:hover {
+    transform: scale(1.1);
+}
+
+.btn {
+    border-radius: 12px;
+}
+
+.text-nav {
+    width: 20%;
+    margin: 0;
+    padding: 0;
+}
+
+.text-nav ul {
+    list-style: none;
+}
+
+.main-layout {
+    display: flex;
+    width: 100%;
+}
+
+footer { 
+    background-color: #ffe4e1;
+    width: 100%; 
+    text-align: center;
+}
+
+/* Main Content styling */
+
+.main-content {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.main-content h1, .main-content h2, main-content h3 {
+    color: #333;
+}
+
+.main-content p {
+    margin: 10px 0;
+}
+
+.main-content p, .main-content ul {
+    margin: 10px 0;
+}
+
+.php-info ul {
+    padding-left: 20px;
+}
+
+/* Styling for inc_chinese_zodiac.php*/
+.zodiac-info {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.zodiac-info h2, .zodiac-info h3 {
+    color: #333;
+}
+
+.zodiac-info p {
+    margin: 10px 0;
+}
+
+/* Styling for inc_php_info.php */
+.php-info {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding: 15px;
+    background-color: #f0f8ff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.php-info h2, .php-info h3 {
+    color: #333;
+}
+
+.php-info p, .php-info ul {
+    margin: 10px 0;
+}
+
+.php-info ul {
+    padding-left: 20px;
+}
+
+/* Styling for inc_home_links_bar.php */
+.home-links-bar {
+    text-align: center;
+    margin: 15px 0;
+    font-family: Arial, sans-serif;
+}
+
+.home-links-bar .home-link {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    margin: 0 10px;
+}
